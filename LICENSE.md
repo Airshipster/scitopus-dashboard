@@ -15,7 +15,7 @@ You may view, copy, share, modify, and use this project for non-commercial purpo
 
 Suggested attribution:
 
-> Based on SciTopus Dashboard: https://github.com/Airshipster/scitopus-dashboard-recovery
+> Based on SciTopus Dashboard: https://github.com/Airshipster/scitopus-dashboard
 
 ## Commercial Use
 
